@@ -264,9 +264,19 @@ Create `.env.local` in the project root:
 MONGODB_URI=mongodb://localhost:27017/user-auth-db
 JWT_SECRET=<strong-random-string>
 JWT_REFRESH_SECRET=<different-strong-random-string>
+ACCESS_TOKEN_EXPIRY_SECONDS=60
+REFRESH_TOKEN_EXPIRY_SECONDS=300
 ```
 
 Generate secrets with: `openssl rand -hex 32`
+
+| Variable | Example | Description |
+|---|---|---|
+| `MONGODB_URI` | `mongodb://localhost:27017/user-auth-db` | MongoDB connection string |
+| `JWT_SECRET` | `fb5db192...` | Secret used to sign access tokens |
+| `JWT_REFRESH_SECRET` | `93555860...` | Secret used to sign refresh tokens (must differ from JWT_SECRET) |
+| `ACCESS_TOKEN_EXPIRY_SECONDS` | `60` | Access token lifetime in seconds (default: 60) |
+| `REFRESH_TOKEN_EXPIRY_SECONDS` | `300` | Refresh token lifetime in seconds (default: 300) |
 
 ---
 
