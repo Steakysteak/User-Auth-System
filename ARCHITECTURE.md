@@ -1,5 +1,9 @@
 # Secure User Authentication System — Architecture
 
+**Live URL:** `https://user-auth-system-dun.vercel.app`
+
+---
+
 ## Overview
 
 A full-stack authentication system built with **Next.js App Router**, **MongoDB**, and **JWT**. It supports user registration, login, protected routes, and automatic session refresh — all without any server-side session storage (stateless / non-sticky).
